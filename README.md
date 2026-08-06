@@ -81,7 +81,7 @@ Library management CLI tracking inventory, renter IDs, return schedules, and ove
 ## Connect with Me
 
 - LinkedIn: [linkedin.com/in/eyuele](https://linkedin.com/in/eyuele)
-- Email: [eyuele44@gmail.com] (update with your real email)
+- Email: [eyuele44@gmail.com]
 - Telegram: [t.me/eyuele](https://t.me/eyuel44)
 
 ---
