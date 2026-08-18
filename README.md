@@ -19,7 +19,7 @@ My goal is to bridge low-level performance with beautiful user experiences.
 
 | Area | Technologies |
 |------|--------------|
-| Languages | C++, JavaScript (ES6+), TypeScript, HTML5, CSS3 |
+| Languages | C++, JavaScript (ES6+), JavaScript, HTML5, CSS3 |
 | Systems Programming | Object-Oriented Design, File Handling, Data Structures & Algorithms |
 | Web Frontend | Responsive Layouts, CSS Grid, Flexbox, Dark Mode, Form Validation |
 | Tools | Git, GitHub, VS Code, Linux CLI, Terminal |
