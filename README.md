@@ -25,7 +25,6 @@ Open to freelance, contract, and collaborative opportunities.
 ### Systems and game development
 
 - **[MP ShootDown](https://github.com/eyuele/mp-shootdown)** — Early-stage 3D multiplayer FPS and custom engine experiment using Rust, WGPU, WGSL, and Winit. The current milestone is building the graphics foundation, vertex buffers, and rendering pipeline.
-- **[Denimbus](https://github.com/eyuele/denimbus)** — Rust game-engine experiment for exploring engine architecture and low-level game systems.
 - **[Library Manager](https://github.com/eyuele/liabrary-manager)** — Rust library-management project.
 - **[Bank Management System](https://github.com/eyuele/Bank_Management_System)** — C++ terminal application covering accounts, authentication, transactions, balances, and interest calculations.
 - **[Student Information Management System](https://github.com/eyuele/StudentInformationManagementSystem)** — C++ CLI system for student records, course allocation, and GPA-related calculations.
