@@ -1,67 +1,95 @@
-# Hi, I'm Eyuel
+<div align="center">
 
-**Software developer | Rust, C++, React/TypeScript, and game systems**  
-Addis Ababa, Ethiopia
+# Hey, I'm Eyuel 👋
 
-I build project-based software across full-stack web applications, low-level systems, and games. I am especially interested in understanding how applications work from the database and backend to the renderer and user interface.
+**Software Developer** · **Rust** · **C++** · **React / TypeScript**
 
-Open to freelance, contract, and collaborative opportunities.
+Building from the database and backend to the renderer and interface.
 
-## What I'm building
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://eyuelportfolio-bice.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eyuele)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eyuelesubalew44@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eyuel44)
 
-- Full-stack browser applications with Rust APIs and React/TypeScript frontends
-- Custom graphics and game-engine foundations with Rust, WGPU, WGSL, and Winit
-- C++ console applications for practicing data structures, file handling, and object-oriented design
-- Developer tools and desktop-oriented workflows
+📍 Addis Ababa, Ethiopia
+
+</div>
+
+## About
+
+I build project-based software across full-stack web applications, low-level systems, and games. I enjoy understanding how an application works end to end—from data modeling and APIs to graphics and UI.
+
+I'm open to **freelance, contract, and collaborative opportunities**.
 
 ## Featured projects
 
-### Full-stack applications
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/theimpostergame">The Imposter Up Game</a></h3>
+      <p>Social deduction browser game with voting, clues, and server-side game sessions.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Rust</code> <code>Axum</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/mp-shootdown">MP ShootDown</a></h3>
+      <p>Early-stage 3D multiplayer FPS and custom rendering engine experiment.</p>
+      <p><code>Rust</code> <code>WGPU</code> <code>WGSL</code> <code>Winit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/accounting-platform">Accounting Platform</a></h3>
+      <p>Full-stack accounting application built around a Rust API and React web client.</p>
+      <p><code>Rust</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/Bank_Management_System">Bank Management System</a></h3>
+      <p>C++ terminal application for accounts, authentication, transactions, balances, and interest.</p>
+      <p><code>C++</code> <code>OOP</code> <code>File Handling</code></p>
+    </td>
+  </tr>
+</table>
 
-- **[The Imposter Up Game](https://github.com/eyuele/theimpostergame)** — Social deduction browser game built with React, TypeScript, Vite, Rust, Axum, PostgreSQL, Argon2, and server-side sessions.
-- **[Accounting Platform](https://github.com/eyuele/accounting-platform)** — Full-stack accounting application under active development, with a Rust API and a TypeScript/React web client.
-- **[Portfolio](https://github.com/eyuele/portfolio)** — Personal portfolio showcasing my projects and frontend work. [Live site](https://eyuelportfolio-bice.vercel.app)
+More work: [Portfolio](https://github.com/eyuele/portfolio) · [Library Manager](https://github.com/eyuele/liabrary-manager) · [Student Management](https://github.com/eyuele/StudentInformationManagementSystem) · [Classic Games Console](https://github.com/eyuele/Classic_Games_Console) · [Word Game](https://github.com/eyuele/WordGame)
 
-### Systems and game development
+## What I work with
 
-- **[MP ShootDown](https://github.com/eyuele/mp-shootdown)** — Early-stage 3D multiplayer FPS and custom engine experiment using Rust, WGPU, WGSL, and Winit. The current milestone is building the graphics foundation, vertex buffers, and rendering pipeline.
-- **[Library Manager](https://github.com/eyuele/liabrary-manager)** — Rust library-management project.
-- **[Bank Management System](https://github.com/eyuele/Bank_Management_System)** — C++ terminal application covering accounts, authentication, transactions, balances, and interest calculations.
-- **[Student Information Management System](https://github.com/eyuele/StudentInformationManagementSystem)** — C++ CLI system for student records, course allocation, and GPA-related calculations.
-- **[Classic Games Console](https://github.com/eyuele/Classic_Games_Console)** — Collection of terminal games implemented with C++.
-- **[Word Game](https://github.com/eyuele/WordGame)** — C++ console word game with scoring and word-bank logic.
+<div align="center">
 
-## Tech stack
+<img src="https://skillicons.dev/icons?i=rust,cpp,ts,js,python,html,css&perline=7" alt="Languages" />
+<br />
+<img src="https://skillicons.dev/icons?i=react,vite,postgres,git,github,vscode,linux&perline=7" alt="Tools and technologies" />
 
-| Area | Technologies |
-|------|--------------|
-| Languages | Rust, C++, TypeScript, JavaScript, Python, HTML, CSS |
-| Backend | Axum, Tokio, PostgreSQL, REST-style APIs, session authentication |
-| Frontend | React, Vite, responsive CSS, TypeScript |
-| Systems and graphics | WGPU, WGSL, Winit, C++ file handling and OOP |
-| Tools | Git, GitHub, Cargo, VS Code, Linux CLI |
+</div>
 
-## Current level
+| Focus | Technologies |
+| --- | --- |
+| Backend | Rust, Axum, Tokio, PostgreSQL, REST APIs, session authentication |
+| Frontend | React, Vite, TypeScript, responsive CSS |
+| Systems & graphics | C++, WGPU, WGSL, Winit, file handling, OOP |
+| Workflow | Git, GitHub, Cargo, VS Code, Linux CLI |
 
-I am an early-to-intermediate developer growing through practical projects. I can build complete application features, work across frontend and backend code, and use Rust/C++ for increasingly systems-oriented software. I am currently strengthening:
+## Currently exploring
 
 - 3D graphics and rendering fundamentals
 - Game-engine architecture
 - Multiplayer networking concepts
 - Database-backed application design
-- Testing, documentation, and maintainable project structure
+- Testing and maintainable project structure
 
-## GitHub
+## GitHub activity
+
+<div align="center">
 
 <a href="https://github.com/eyuele">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=eyuele&show_icons=true&theme=tokyonight&hide_border=true" alt="Eyuele's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyuele&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=eyuele&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Eyuele's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyuele&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Eyuele's top languages" />
 </a>
 
-## Connect
+</div>
 
-- [LinkedIn](https://linkedin.com/in/eyuele)
-- [Email](mailto:eyuelesubalew44@gmail.com)
-- [Telegram](https://t.me/eyuel44)
+<div align="center">
 
 > **Simplicity is the ultimate sophistication.**
+
+</div>
